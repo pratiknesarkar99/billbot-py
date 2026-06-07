@@ -1,0 +1,17 @@
+CITY POWER & LIGHT
+Account Number: 4821-009-3345
+Service Address: 123 Maple St, Austin TX 78701
+Billing Period: March 1 - March 31, 2025
+Due Date: April 15, 2025
+
+CHARGES SUMMARY
+Previous Balance:        $0.00
+Energy Charge (710 kWh): $78.10
+Transmission Charge:     $10.20
+Distribution Charge:     $16.90
+Taxes & Fees:            $7.25
+Total Amount Due:        $112.45
+
+USAGE HISTORY
+February 2025: 650 kWh - $101.20
+March 2025:    710 kWh - $112.45
