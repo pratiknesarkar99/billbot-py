@@ -45,7 +45,7 @@ Then interact with BillBot in the terminal:
 ## Project Structure
 
 ```
-proj1/
+billbot-py/
 ├── main.py              # Main entry point and conversational loop
 ├── pyproject.toml       # Project metadata and dependencies
 ├── README.md            # This file
